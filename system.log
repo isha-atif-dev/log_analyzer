@@ -1,0 +1,10 @@
+INFO User logged in
+INFO User accessed dashboard
+WARNING Disk usage at 85 percent
+ERROR Database connection failed
+INFO User logged out
+ERROR Timeout while processing request
+INFO User logged in
+WARNING High memory usage detected
+ERROR Database connection failed
+INFO User logged out
