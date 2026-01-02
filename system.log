@@ -7,4 +7,5 @@ ERROR Timeout while processing request
 INFO User logged in
 WARNING High memory usage detected
 ERROR Database connection failed
+DEBUG Cache cleared
 INFO User logged out
